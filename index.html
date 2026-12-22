@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Filmarchiv</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Filmarchiv">
+<meta property="og:description" content="Mein Film- und Serienarchiv: suchen, Infos lesen, sehen wo es läuft und als gesehen markieren.">
+<meta property="og:url" content="https://film.kompassapps.de/">
+<meta property="og:image" content="https://film.kompassapps.de/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Mein Film- und Serienarchiv: suchen, Infos lesen, sehen wo es läuft und als gesehen markieren.">
 <meta name="theme-color" content="#0f0f14">
 <link rel="manifest" href="manifest.webmanifest">
@@ -1924,5 +1933,8 @@ if(ghToken) syncJetzt();
 setTimeout(()=>neuigkeitenPruefen(false), 4000);
 })();
 </script>
+<script src="kompass-start.js"></script>
+<script src="kompass-farben.js"></script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:"&&/kompassapps\.de$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(function(){})</script>
 </body>
 </html>
