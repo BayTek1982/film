@@ -1,5 +1,5 @@
 /* Einfacher Zwischenspeicher: zuerst Internet, ohne Internet die letzte gespeicherte Fassung */
-const CACHE="film-v1";
+const CACHE="film-v3";
 self.addEventListener("install",e=>self.skipWaiting());
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("film-v")&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{const r=e.request;if(r.method!=="GET"||new URL(r.url).origin!==location.origin||r.headers.has("range"))return;
